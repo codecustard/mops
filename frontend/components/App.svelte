@@ -8,9 +8,11 @@
 	import InstallDoc from "./docs/InstallDoc.svelte";
 	import PublishDoc from "./docs/PublishDoc.svelte";
 	import ConfigDoc from "./docs/ConfigDoc.svelte";
+	import TestCodeScroll from "./TestCodeScroll.svelte";
 	// import UserPage from './docs/UserPage.svelte';
 
 	let routes = [
+		{path: "/_test/code-scroll", component: TestCodeScroll},
 		{path: "/", component: Home},
 		{path: "/docs/install", component: InstallDoc},
 		{path: "/docs/publish", component: PublishDoc},
